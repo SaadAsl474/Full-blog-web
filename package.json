@@ -1,0 +1,16 @@
+{
+  "name": "blog-workspace",
+  "private": true,
+  "scripts": {
+    "dev": "cd blog && npm run dev",
+    "server": "cd server && npm start",
+    "server:dev": "cd server && npm run dev",
+    "build": "cd blog && npm run build",
+    "preview": "cd blog && npm run preview",
+    "lint": "cd blog && npm run lint"
+  },
+  "dependencies": {
+    "mongodb": "^7.5.0",
+    "yup": "^1.7.1"
+  }
+}
